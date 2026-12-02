@@ -1,0 +1,12 @@
+{% assign visitor_counter = '9203598600' %}
+<h2 id="visitor-overview">Visitor Overview</h2>
+
+<div style="display: grid; gap: 8px; justify-items: start;">
+  <img src="https://www.stats4u.net/c/{{ visitor_counter }}-950.png?form=panel&amp;pal=indigo&amp;el=1,3"
+       alt="Today's and total visits" decoding="async" fetchpriority="low" referrerpolicy="origin">
+  <!-- The map reads the same counter. Stats4U's rl=1 keeps the map request from adding another visit. -->
+  <img src="https://www.stats4u.net/c/{{ visitor_counter }}-map_w.png?rl=1"
+       alt="World map of visits by country and region" width="300" height="181"
+       style="height: auto;" loading="lazy" decoding="async" referrerpolicy="no-referrer">
+  <small>Counting since December 2, 2026. <a href="https://www.stats4u.net/en/live/{{ visitor_counter }}">Detailed statistics</a></small>
+</div>
