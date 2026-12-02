@@ -6,6 +6,7 @@
   <li><a href="https://neurips.cc/"><autocolor>Annual Conference on Neural Information Processing Systems (NeurIPS)</autocolor></a></li>
   <li><a href="https://icml.cc/"><autocolor>International Conference on Machine Learning (ICML) </autocolor></a></li>
   <li><a href="https://iclr.cc/"><autocolor>International Conference on Learning Representations (ICLR) </autocolor></a></li>
+  <li><a href="https://cvpr.thecvf.com/"><autocolor>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR)</autocolor></a></li>
   <li><a href="https://acmmm2025.org/"><autocolor>ACM International Conference on Multimedia (ACM MM) </autocolor></a></li>
 </ul>
 
