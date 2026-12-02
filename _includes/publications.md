@@ -11,7 +11,9 @@
     {% if link.image %} 
     <img src="{{ link.image }}" class="teaser img-fluid z-depth-1"
       {% if link.image_alt %}alt="{{ link.image_alt | escape }}"{% endif %}
-      {% if link.image_fit == 'contain' %}style="object-fit: contain; background-color: white;"{% endif %}>
+      {% if link.image_fit == 'contain' %}
+      style="object-fit: contain; background-color: white; box-sizing: border-box; padding-top: 22px;"
+      {% endif %}>
     {% if link.conference_short %} 
     <abbr class="badge">{{ link.conference_short }}</abbr>
     {% endif %}
