@@ -12,6 +12,7 @@ I received my Ph.D. degree from the school of Computer Science and Engineering a
 
 - **Generation Model**: Diffusion-based Foundation Model, Layout-to-image Generation
 - **Perceptron Model**: Depth Estimation, Remote Sensing Object Detection, General Object Detection
+- **Large Language Models (LLMs)**
 
 ## News
 
