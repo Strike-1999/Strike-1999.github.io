@@ -1,5 +1,13 @@
 main:
 
+  - title: "GDR-Det: Geometry-Adaptive Dynamic Routing for Real-Time UAV Object Detection"
+    authors: "Haiyuan Qian, <strong>Xinhao Cai†</strong>, Tao Chen, Zeren Sun, Huaiping Ding, Qiaolin Ye, Yazhou Yao†"
+    conference_short: "AAAI"
+    conference: "AAAI Conference on Artificial Intelligence <strong>(AAAI)</strong>, 2027."
+    image: "./assets/img/gdr-det.png"
+    image_alt: "Figure 3: GDR-Det architecture and detailed modules"
+    image_fit: "contain"
+
   - title: "PKINet-v2: Towards Powerful and Efficient Poly-Kernel Remote Sensing Object Detection"
     authors: "<strong>Xinhao Cai</strong>, Liulei Li, Gensheng Pei, Zeren Sun, Yazhou Yao†, Wenguan Wang†"
     conference_short: "ECCV"
