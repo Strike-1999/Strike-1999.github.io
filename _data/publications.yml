@@ -17,6 +17,16 @@ main:
     bibtex: ""
     image: "./assets/img/pkinet-v2.png"
 
+  - title: "Beyond Attention: Convolutional Global Context for Remote Sensing Change Detection"
+    authors: "Zhenyu Yang, Gensheng Pei†, Junzhu Mao, <strong>Xinhao Cai</strong>, Tao Chen, Yazhou Yao†"
+    conference_short: "ECCV"
+    conference: "European Conference on Computer Vision <strong>(ECCV)</strong>, 2026."
+    pdf: "https://media.eventhosts.cc/Conferences/ECCV2026/pdfs/3325.pdf"
+    code: "https://github.com/NUST-Machine-Intelligence-Laboratory/ChangeGCC"
+    image: "./assets/img/changegcc.png"
+    image_alt: "ChangeGCC architecture shown in Figure 2"
+    image_fit: "contain"
+
   - title: "Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation"
     authors: "<strong>Xinhao Cai</strong>, Gensheng Pei, Zeren Sun, Yazhou Yao†, Fumin Shen, Wenguan Wang†"
     conference_short: "CVPR"
