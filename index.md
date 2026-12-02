@@ -18,6 +18,7 @@ I received my Ph.D. degree from the school of Computer Science and Engineering a
 - **[Nov. 2026]** Our paper "GDR-Det: Geometry-Adaptive Dynamic Routing for Real-Time UAV Object Detection" is accepted to **AAAI 2027**!
 - **[June 2026]** I received my Ph.D. degree from Nanjing University of Science and Technology.
 - **[June 2026]** Our paper "PKINet-v2: Towards Powerful and Efficient Poly-Kernel Remote Sensing Object Detection" is accepted to **ECCV 2026**!
+- **[June 2026]** Our paper "Beyond Attention: Convolutional Global Context for Remote Sensing Change Detection" is accepted to **ECCV 2026**!
 - **[Feb. 2026]** Our paper "Iris: Bringing Real-World Priors into Diffusion Model for Monocular Depth Estimation" is accepted to **CVPR 2026**!
 - **[Feb. 2026]** Our paper "PEARL: Geometry Aligns Semantics for Training-Free Open-Vocabulary Semantic Segmentation" is accepted to **CVPR 2026**!
 - **[Jan. 2026]** Our paper "Beyond Frequency: Scoring-Driven Debiasing for Object Detection via Blueprint-Prompted Image Synthesis" is accepted to **ICLR 2026**!
